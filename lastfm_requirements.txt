@@ -1,0 +1,11 @@
+# Last.fm Music Recommendation App - Requirements
+# Super simple - just 3 libraries!
+
+# For making API requests to Last.fm
+requests==2.31.0
+
+# For database
+mysql-connector-python==8.2.0
+
+# For data analysis (you already know this!)
+pandas==2.1.4
